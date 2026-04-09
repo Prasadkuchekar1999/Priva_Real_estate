@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
   # Create Responsive Figma Screens
 
@@ -9,3 +10,6 @@
 
   Run `npm run dev` to start the development server.
   
+=======
+# Priva_Real_estate
+>>>>>>> 8eb322ddbc7ebdd1fded14c1d280df681e0c284a
